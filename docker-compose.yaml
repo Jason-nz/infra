@@ -10,7 +10,7 @@ services:
   jellyfin:  
     image: ghcr.io/jellyfin/jellyfin:10.11.11
   mosquitto:
-    image: docker.io/eclipse-mosquitto:2.0.22
+    image: docker.io/eclipse-mosquitto:2.0.23
   transmission:
     image: ghcr.io/linuxserver/transmission:latest@sha256:dcb8d17da64dbcdcb3662a3dbaa491d864d0f3eb6f8c0701244a25a61abf0da9
   radarr:
