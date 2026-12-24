@@ -14,4 +14,4 @@ services:
   transmission:
     image: ghcr.io/linuxserver/transmission:latest@sha256:5965c4fa29bdc5f2da0be179e12724c80c4afce1a839fcec265d534bd414c180
   radarr:
-    image: lscr.io/linuxserver/radarr:7.0.3@sha256:aadd795db4c32fd8a94afce373491d37e8030a1c876b845b5eb37f18e79b9bda
+    image: lscr.io/linuxserver/radarr:7.1.2@sha256:70ac2568d013c5dbdd19c4d44096aa21bf6bd4f72df1c0acbb5a032074b3ca3d
